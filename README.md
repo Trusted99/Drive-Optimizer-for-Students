@@ -111,10 +111,6 @@ Open the frontend at `http://127.0.0.1:5500` and the API documentation at `http:
 - Test with temporary folders before using the tool on important files.
 - Keep the API bound to `127.0.0.1` during local development. Do not expose filesystem operations publicly without appropriate authentication and access controls.
 
-## Project status
 
-Drive Organizer is being developed iteratively. The local scanning, analysis and organization workflow is the core; browser/API integration should be tested end-to-end in the target environment before describing the application as production-ready.
-
----
 
 **Drive Organizer — scan it, understand it, organize it.**
